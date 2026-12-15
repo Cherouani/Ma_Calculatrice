@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group
+        android:id="@+id/screens"
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_standard"
+            android:icon="@drawable/standart_foreground"
+            android:title="Standard"/>
+        <item
+            android:id="@+id/nav_scientific"
+            android:icon="@drawable/scientific_foreground"
+            android:title="Scientifique"/>
+        <item
+            android:id="@+id/nav_devises"
+            android:icon="@drawable/devises"
+            android:title="Devises"/>
+        <item
+            android:id="@+id/nav_graph"
+            android:icon="@drawable/graphique"
+            android:title="Graphique"/>
+    </group>
+    <group android:id="@+id/account">
+        <item
+            android:id="@+id/nav_logout"
+            android:icon="@android:drawable/ic_lock_power_off"
+            android:title="Se déconnecter"/>
+    </group>
+</menu>

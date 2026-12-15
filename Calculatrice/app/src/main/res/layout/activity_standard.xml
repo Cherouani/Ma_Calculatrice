@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="#F3F6FB">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#F3F6FB"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp">
+
+            <TextView
+                android:id="@+id/btn_menu"
+                android:layout_width="45dp"
+                android:layout_height="match_parent"
+                android:text="☰"
+                android:textColor="#1E293B"
+                android:textSize="28sp"
+                android:gravity="center"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Standard Calculator"
+                android:textColor="#1E293B"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:layout_marginStart="10dp"/>
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="170dp"
+            android:layout_margin="4dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="4dp"
+            app:strokeWidth="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:orientation="vertical"
+                android:paddingHorizontal="20dp">
+
+                <TextView android:id="@+id/tv_expression"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="end"
+                    android:singleLine="true"
+                    android:ellipsize="start"
+                    android:textColor="#64748B"
+                    android:textSize="22sp"/>
+
+                <TextView android:id="@+id/tv_result"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="0"
+                    android:gravity="end"
+                    android:singleLine="true"
+                    android:ellipsize="start"
+                    android:textColor="#1E293B"
+                    android:textSize="44sp"
+                    android:textStyle="bold"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="4"
+            android:rowCount="5"
+            android:useDefaultMargins="true">
+
+            <Button
+                android:textColor="#B4233A"
+                android:backgroundTint="#FDE2E4"
+                app:backgroundTint="#FDE2E4"
+                android:id="@+id/btn_clear"
+                android:text="C" style="@style/CalcButton"/>
+            <Button
+                android:textColor="#B4233A"
+                android:backgroundTint="#FDE2E4"
+                app:backgroundTint="#FDE2E4"
+                android:id="@+id/btn_del"
+                android:text="DEL" style="@style/CalcButton"/>
+            <Button
+                android:textColor="#1D4ED8"
+                android:backgroundTint="#DBEAFE"
+                app:backgroundTint="#DBEAFE"
+                android:id="@+id/btn_percent"
+                android:text="%" style="@style/CalcButton"/>
+            <Button
+                android:textColor="#1D4ED8"
+                android:backgroundTint="#DBEAFE"
+                app:backgroundTint="#DBEAFE"
+                android:id="@+id/btn_divide"
+                android:text="÷" style="@style/CalcButton"/>
+
+            <Button
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn7"
+                android:text="7" style="@style/CalcButton"/>
+            <Button
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn8"
+                android:text="8" style="@style/CalcButton"/>
+            <Button
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn9"
+                android:text="9" style="@style/CalcButton"/>
+            <Button
+                android:textColor="#1D4ED8"
+                android:backgroundTint="#DBEAFE"
+                app:backgroundTint="#DBEAFE"
+                android:id="@+id/btn_multiply"
+                android:text="×" style="@style/CalcButton"/>
+
+            <Button
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn4"
+                android:text="4" style="@style/CalcButton"/>
+            <Button
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn5"
+                android:text="5" style="@style/CalcButton"/>
+            <Button
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn6"
+                android:text="6" style="@style/CalcButton"/>
+            <Button
+                android:textColor="#1D4ED8"
+                android:backgroundTint="#DBEAFE"
+                app:backgroundTint="#DBEAFE"
+                android:id="@+id/btn_subtract"
+                android:text="-" style="@style/CalcButton"/>
+
+            <Button
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn1"
+                android:text="1" style="@style/CalcButton"/>
+            <Button
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn2"
+                android:text="2" style="@style/CalcButton"/>
+            <Button
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn3"
+                android:text="3" style="@style/CalcButton"/>
+            <Button
+                android:textColor="#1D4ED8"
+                android:backgroundTint="#DBEAFE"
+                app:backgroundTint="#DBEAFE"
+                android:id="@+id/btn_add"
+                android:text="+" style="@style/CalcButton"/>
+
+            <Button
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn_sign"
+                android:text="+/-" style="@style/CalcButton"/>
+            <Button
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn0"
+                android:text="0" style="@style/CalcButton"/>
+            <Button
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn_dot"
+                android:text="." style="@style/CalcButton"/>
+            <Button
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#2563EB"
+                app:backgroundTint="#2563EB"
+                android:id="@+id/btn_equal"
+                android:text="=" style="@style/CalcButton"/>
+
+        </GridLayout>
+
+    </LinearLayout>
+
+
+    <com.google.android.material.navigation.NavigationView android:id="@+id/navigation_view"
+        android:layout_width="280dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:background="#FFFFFF"
+        app:itemTextColor="#1E293B" app:itemIconTint="#2563EB"
+        app:headerLayout="@layout/header" app:menu="@menu/menu"/>
+
+</androidx.drawerlayout.widget.DrawerLayout>

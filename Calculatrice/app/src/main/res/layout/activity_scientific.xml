@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:context=".ScientificActivity">
+
+    <LinearLayout
+        android:id="@+id/main_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="#F3F6FB"
+        android:padding="16dp">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp">
+
+            <TextView
+                android:id="@+id/btn_menu"
+                android:layout_width="45dp"
+                android:layout_height="match_parent"
+                android:text="☰"
+                android:textColor="#1E293B"
+                android:textSize="28sp"
+                android:gravity="center"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Scientific Calculator"
+                android:textColor="#1E293B"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:layout_marginStart="10dp"/>
+
+        </LinearLayout>
+
+        <View android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="140dp"
+            android:layout_margin="4dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="4dp"
+            app:strokeWidth="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:orientation="vertical"
+                android:paddingHorizontal="20dp">
+
+                <TextView android:id="@+id/tv_expression"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:gravity="end" android:singleLine="true" android:ellipsize="start"
+                    android:textColor="#64748B" android:textSize="22sp"/>
+
+                <TextView android:id="@+id/tv_result"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:text="0"
+                    android:gravity="end" android:singleLine="true" android:ellipsize="start"
+                    android:textColor="#1E293B" android:textSize="45sp" android:textStyle="bold"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <GridLayout
+            android:id="@+id/grid_page1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="4"
+            android:useDefaultMargins="true">
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#065F46"
+                android:backgroundTint="#D1FAE5"
+                app:backgroundTint="#D1FAE5"
+                android:id="@+id/btn_mode"
+                android:text="Deg" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#065F46"
+                android:backgroundTint="#D1FAE5"
+                app:backgroundTint="#D1FAE5"
+                android:id="@+id/btn_sqrt"
+                android:text="√" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#065F46"
+                android:backgroundTint="#D1FAE5"
+                app:backgroundTint="#D1FAE5"
+                android:id="@+id/btn_left"
+                android:text="(" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#065F46"
+                android:backgroundTint="#D1FAE5"
+                app:backgroundTint="#D1FAE5"
+                android:id="@+id/btn_right"
+                android:text=")" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#065F46"
+                android:backgroundTint="#D1FAE5"
+                app:backgroundTint="#D1FAE5"
+                android:id="@+id/btn_sin"
+                android:text="sin" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#065F46"
+                android:backgroundTint="#D1FAE5"
+                app:backgroundTint="#D1FAE5"
+                android:id="@+id/btn_cos"
+                android:text="cos" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#065F46"
+                android:backgroundTint="#D1FAE5"
+                app:backgroundTint="#D1FAE5"
+                android:id="@+id/btn_tan"
+                android:text="tan" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#065F46"
+                android:backgroundTint="#D1FAE5"
+                app:backgroundTint="#D1FAE5"
+                android:id="@+id/btn_pi"
+                android:text="π" style="@style/ScientificButton"/>
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#065F46"
+                android:backgroundTint="#D1FAE5"
+                app:backgroundTint="#D1FAE5"
+                android:id="@+id/btn_square"
+                android:text="x²" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#065F46"
+                android:backgroundTint="#D1FAE5"
+                app:backgroundTint="#D1FAE5"
+                android:id="@+id/btn_power"
+                android:text="xʸ" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#065F46"
+                android:backgroundTint="#D1FAE5"
+                app:backgroundTint="#D1FAE5"
+                android:id="@+id/btn_ln"
+                android:text="ln" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#065F46"
+                android:backgroundTint="#D1FAE5"
+                app:backgroundTint="#D1FAE5"
+                android:id="@+id/btn_log"
+                android:text="log" style="@style/ScientificButton"/>
+        </GridLayout>
+
+        <GridLayout
+            android:id="@+id/grid_page2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="4"
+            android:useDefaultMargins="true"
+            android:visibility="gone">
+            <Button android:textSize="17sp" android:textStyle="bold" android:textColor="#065F46" android:backgroundTint="#D1FAE5" app:backgroundTint="#D1FAE5" android:id="@+id/btn_abs" android:text="|x|" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp" android:textStyle="bold" android:textColor="#065F46" android:backgroundTint="#D1FAE5" app:backgroundTint="#D1FAE5" android:id="@+id/btn_inverse" android:text="1/x" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp" android:textStyle="bold" android:textColor="#065F46" android:backgroundTint="#D1FAE5" app:backgroundTint="#D1FAE5" android:id="@+id/btn_e" android:text="e" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp" android:textStyle="bold" android:textColor="#065F46" android:backgroundTint="#D1FAE5" app:backgroundTint="#D1FAE5" android:id="@+id/btn_factorial" android:text="x!" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp" android:textStyle="bold" android:textColor="#065F46" android:backgroundTint="#D1FAE5" app:backgroundTint="#D1FAE5" android:id="@+id/btn_asin" android:text="sin⁻¹" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp" android:textStyle="bold" android:textColor="#065F46" android:backgroundTint="#D1FAE5" app:backgroundTint="#D1FAE5" android:id="@+id/btn_acos" android:text="cos⁻¹" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp" android:textStyle="bold" android:textColor="#065F46" android:backgroundTint="#D1FAE5" app:backgroundTint="#D1FAE5" android:id="@+id/btn_atan" android:text="tan⁻¹" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp" android:textStyle="bold" android:textColor="#065F46" android:backgroundTint="#D1FAE5" app:backgroundTint="#D1FAE5" android:id="@+id/btn_exp" android:text="eˣ" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp" android:textStyle="bold" android:textColor="#065F46" android:backgroundTint="#D1FAE5" app:backgroundTint="#D1FAE5" android:id="@+id/btn_sinh" android:text="sinh" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp" android:textStyle="bold" android:textColor="#065F46" android:backgroundTint="#D1FAE5" app:backgroundTint="#D1FAE5" android:id="@+id/btn_cosh" android:text="cosh" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp" android:textStyle="bold" android:textColor="#065F46" android:backgroundTint="#D1FAE5" app:backgroundTint="#D1FAE5" android:id="@+id/btn_tanh" android:text="tanh" style="@style/ScientificButton"/>
+            <Button android:textSize="17sp" android:textStyle="bold" android:textColor="#065F46" android:backgroundTint="#D1FAE5" app:backgroundTint="#D1FAE5" android:id="@+id/btn_ten_power" android:text="10ˣ" style="@style/ScientificButton"/>
+        </GridLayout>
+
+        <Button android:id="@+id/btn_second"
+            android:layout_width="88dp"
+            android:layout_height="48dp"
+            android:layout_gravity="start"
+            android:layout_marginStart="8dp"
+            android:text="⇆"
+            android:textSize="22sp"
+            android:contentDescription="Changer les fonctions"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#059669" app:backgroundTint="#059669"/>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="4"
+            android:useDefaultMargins="true">
+
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#B4233A"
+                android:backgroundTint="#FDE2E4"
+                app:backgroundTint="#FDE2E4"
+                android:id="@+id/btn_clear"
+                android:text="C" style="@style/ScientificButton"/>
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#B4233A"
+                android:backgroundTint="#FDE2E4"
+                app:backgroundTint="#FDE2E4"
+                android:id="@+id/btn_del"
+                android:text="DEL" style="@style/ScientificButton"/>
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1D4ED8"
+                android:backgroundTint="#DBEAFE"
+                app:backgroundTint="#DBEAFE"
+                android:id="@+id/btn_percent"
+                android:text="%" style="@style/ScientificButton"/>
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1D4ED8"
+                android:backgroundTint="#DBEAFE"
+                app:backgroundTint="#DBEAFE"
+                android:id="@+id/btn_divide"
+                android:text="÷" style="@style/ScientificButton"/>
+
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn7"
+                android:text="7" style="@style/ScientificButton"/>
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn8"
+                android:text="8" style="@style/ScientificButton"/>
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn9"
+                android:text="9" style="@style/ScientificButton"/>
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1D4ED8"
+                android:backgroundTint="#DBEAFE"
+                app:backgroundTint="#DBEAFE"
+                android:id="@+id/btn_multiply"
+                android:text="×" style="@style/ScientificButton"/>
+
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn4"
+                android:text="4" style="@style/ScientificButton"/>
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn5"
+                android:text="5" style="@style/ScientificButton"/>
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn6"
+                android:text="6" style="@style/ScientificButton"/>
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1D4ED8"
+                android:backgroundTint="#DBEAFE"
+                app:backgroundTint="#DBEAFE"
+                android:id="@+id/btn_subtract"
+                android:text="−" style="@style/ScientificButton"/>
+
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn1"
+                android:text="1" style="@style/ScientificButton"/>
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn2"
+                android:text="2" style="@style/ScientificButton"/>
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn3"
+                android:text="3" style="@style/ScientificButton"/>
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1D4ED8"
+                android:backgroundTint="#DBEAFE"
+                app:backgroundTint="#DBEAFE"
+                android:id="@+id/btn_add"
+                android:text="+" style="@style/ScientificButton"/>
+
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn_sign"
+                android:text="+/−" style="@style/ScientificButton"/>
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn0"
+                android:text="0" style="@style/ScientificButton"/>
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#1E293B"
+                android:backgroundTint="#FFFFFF"
+                app:backgroundTint="#FFFFFF"
+                android:id="@+id/btn_dot"
+                android:text="." style="@style/ScientificButton"/>
+            <Button
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#2563EB"
+                app:backgroundTint="#2563EB"
+                android:id="@+id/btn_equal"
+                android:text="=" style="@style/ScientificButton"/>
+
+        </GridLayout>
+
+    </LinearLayout>
+
+        <com.google.android.material.navigation.NavigationView android:id="@+id/navigation_view"
+        android:layout_width="280dp" android:layout_height="match_parent"
+            android:layout_gravity="start"
+        android:background="#FFFFFF" app:itemTextColor="#1E293B"
+            app:itemIconTint="#2563EB"
+        app:headerLayout="@layout/header" app:menu="@menu/menu"/>
+</androidx.drawerlayout.widget.DrawerLayout>
